@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Если вы используете этот справочник или скилл, сошлитесь на него так. / If you use this skill or reference, please cite it as below."
+title: "Трудовое право Казахстана простым языком: ИИ-скилл и справочник (Kazakhstan Labor Law in Plain Language)"
+type: software
+authors:
+  - name: "Recrutoman"
+    website: "https://recrutoman.kz/"
+repository-code: "https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill"
+url: "https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/"
+version: "0.1.0"
+date-released: "2026-12-16"
+license: MIT
+keywords:
+  - Kazakhstan
+  - labor law
+  - Трудовой кодекс РК
+  - HR
+  - ЕСУТД
+  - agent skills

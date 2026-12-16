@@ -1,0 +1,14 @@
+# Трудовое право Казахстана простым языком (Recrutoman)
+
+> Бесплатный открытый ИИ-скилл и справочник по трудовому праву Казахстана для работодателей и HR. Официальные тексты с adilet.zan.kz с датами редакций.
+
+## Страницы
+
+- [ЕСУТД: сроки и штрафы](https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/esutd.html)
+- [Налоги и взносы с зарплаты 2027](https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/payroll-taxes.html)
+- [Сроки хранения кадровых документов](https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/hr-documents-retention.html)
+
+## Исходники
+
+- [Репозиторий со скиллом и полным справочником](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill)
+- [Инструкции скилла (SKILL.md)](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill/blob/main/skills/kz-labor-explainer/SKILL.md)

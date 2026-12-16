@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/sitemap.xml
