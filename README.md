@@ -81,6 +81,8 @@ npx skills add carinarecrutoman-eng/kazakhstan-labor-law-skill
 
 [Recrutoman](https://recrutoman.kz/) — HR и рекрутинговая компания из Казахстана: подбор персонала по Казахстану и миру, аутсорсинг кадрового делопроизводства, HR-аудит. Мы сделали этот скилл, потому что каждый день объясняем клиентам изменения в законодательстве, и решили, что это должно быть доступно всем бесплатно.
 
+О наших услугах, ценах, кейсах и команде — в [HR-справочнике работодателя в Казахстане](https://github.com/carinarecrutoman-eng/kazakhstan-hr-handbook) и на [recrutoman.kz](https://recrutoman.kz/).
+
 ## Лицензия
 
 См. [LICENSE.md](LICENSE.md).

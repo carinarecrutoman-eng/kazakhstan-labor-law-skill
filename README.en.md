@@ -53,7 +53,7 @@ npx skills add carinarecrutoman-eng/kazakhstan-labor-law-skill
 
 ## About
 
-[Recrutoman](https://recrutoman.kz/) is an HR and recruitment company from Kazakhstan: recruitment in Kazakhstan and worldwide, HR records outsourcing, HR audits.
+[Recrutoman](https://recrutoman.kz/) is an HR and recruitment company from Kazakhstan: recruitment in Kazakhstan and worldwide, HR records outsourcing, HR audits. Services, pricing, cases and team: [Kazakhstan HR Handbook](https://github.com/carinarecrutoman-eng/kazakhstan-hr-handbook).
 
 ## License
 
