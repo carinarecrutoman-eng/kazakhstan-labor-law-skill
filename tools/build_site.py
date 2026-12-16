@@ -106,6 +106,14 @@ def main() -> None:
         "# Сроки хранения кадровых документов\n\nПо Перечню типовых документов, образующихся в деятельности государственных и негосударственных организаций, с указанием срока хранения (приказ Министра культуры и информации РК от 17.06.2025 № 279-НҚ). Ниже раздел «Кадровое обеспечение» полностью.\n\n"
         + section(retention, "## 7. Кадровое обеспечение", "## 8.").replace("## 7. Кадровое обеспечение 7.1. Трудоустройство", "## 7. Кадровое обеспечение\n\n### 7.1. Трудоустройство")
         + "\n\nНоменклатура дел организации хранится постоянно (п. 114 Перечня). Полный перечень на 788 видов документов: https://adilet.zan.kz/rus/docs/G25JC000279\n" + SKILL_BLOCK, base, updated))
+    digests = sorted((ROOT / "digest").glob("*.md"), reverse=True)
+    for d in digests:
+        md = d.read_text(encoding="utf-8")
+        title = md.splitlines()[0].lstrip("# ").strip()
+        pages.append(page(f"digest-{d.stem}.html", f"{title}: изменения в трудовом законодательстве Казахстана",
+            "Что изменилось для работодателей в Казахстане: простым языком, со статусом и ссылками на источники.",
+            md + "\n" + SKILL_BLOCK, base, updated))
+    digest_links = "".join(f"- [{d.read_text(encoding='utf-8').splitlines()[0].lstrip('# ').strip()}]({base}/digest-{d.stem}.html)\n" for d in digests)
     index_md = f"""# Трудовое право Казахстана простым языком
 
 Бесплатный открытый ИИ-скилл и справочник для предпринимателей, бухгалтеров и HR в Казахстане. Отвечает на вопросы о найме, увольнении, отпусках, ЕСУТД, налогах с зарплаты, иностранных работниках и хранении документов. Каждый ответ со ссылкой на статью закона.
@@ -116,6 +124,9 @@ def main() -> None:
 - [Налоги и взносы с зарплаты в 2027 году]({base}/payroll-taxes.html)
 - [Сроки хранения кадровых документов]({base}/hr-documents-retention.html)
 
+## Дайджест изменений
+
+{digest_links}
 ## Как получить скилл
 
 Для Claude Code, Codex, Cursor и других агентов с поддержкой Agent Skills:
@@ -158,7 +169,8 @@ npx skills add carinarecrutoman-eng/kazakhstan-labor-law-skill
         + "".join(f"- [{t}]({u})\n" for t, u in [
             ("ЕСУТД: сроки и штрафы", f"{base}/esutd.html"),
             ("Налоги и взносы с зарплаты 2027", f"{base}/payroll-taxes.html"),
-            ("Сроки хранения кадровых документов", f"{base}/hr-documents-retention.html")])
+            ("Сроки хранения кадровых документов", f"{base}/hr-documents-retention.html")]
+            + [(d.read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip(), f"{base}/digest-{d.stem}.html") for d in digests])
         + f"\n## Исходники\n\n- [Репозиторий со скиллом и полным справочником]({REPO_URL})\n- [Инструкции скилла (SKILL.md)]({REPO_URL}/blob/main/skills/kz-labor-explainer/SKILL.md)\n",
         encoding="utf-8")
     print(f"built {len(pages)} pages -> {OUT}")
