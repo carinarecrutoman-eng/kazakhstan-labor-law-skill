@@ -63,6 +63,8 @@ npx skills add carinarecrutoman-eng/kazakhstan-labor-law-skill
 
 **Claude (сайт и приложение):** скачайте готовый архив [kz-labor-explainer.zip](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill/raw/main/download/kz-labor-explainer.zip), откройте в Claude **Customize → Skills**, нажмите **+ → Create skill → Upload a skill** и выберите архив. Кнопка Code → Download ZIP на GitHub для этого не подходит: она скачивает весь репозиторий.
 
+**ChatGPT:** версия-плагин отправляется в каталог ChatGPT. Архив плагина: [kazakhstan-labor-law-chatgpt-plugin.zip](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill/raw/main/download/kazakhstan-labor-law-chatgpt-plugin.zip), как он собирается и публикуется: [chatgpt/SUBMISSION.md](chatgpt/SUBMISSION.md). Политика конфиденциальности: [privacy.html](https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/privacy.html).
+
 **Без установки:** откройте [SKILL.md](skills/kz-labor-explainer/SKILL.md), скопируйте инструкции в любой ИИ-чат и вставьте свой документ.
 
 ## Дайджест изменений
