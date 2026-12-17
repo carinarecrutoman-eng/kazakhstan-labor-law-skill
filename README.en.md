@@ -42,7 +42,7 @@ npx skills add carinarecrutoman-eng/kazakhstan-labor-law-skill
 
 **Codex, manually:** copy `skills/kz-labor-explainer` to `.agents/skills/` in your project.
 
-**Claude (web and apps):** download a ZIP of the `kz-labor-explainer` folder and upload it under Skills in settings.
+**Claude (web and apps):** download [kz-labor-explainer.zip](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill/raw/main/download/kz-labor-explainer.zip), then in Claude open **Customize → Skills**, click **+ → Create skill → Upload a skill** and choose the archive.
 
 ## Important
 
